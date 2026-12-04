@@ -1,9 +1,7 @@
 name: CI
 
 on:
-  push:
-    branches: [main]
-  pull_request:
+  # MSI CI: manual dispatch only. Previous triggers: push, pull_request
   workflow_dispatch:
 
 env:
@@ -13,7 +11,7 @@ env:
 jobs:
   test:
     name: Rust stable
-    runs-on: ubuntu-latest
+    runs-on: msi
     steps:
       - name: Checkout
         uses: actions/checkout@v6

@@ -15,7 +15,7 @@ env:
 jobs:
   crates-io:
     name: Publish to crates.io
-    runs-on: ubuntu-latest
+    runs-on: msi
     environment: crates-io
     permissions:
       contents: read
