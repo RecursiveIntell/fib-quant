@@ -1,4 +1,6 @@
 [package]
+# This snapshot is retained for reproducibility. Releases come from Libraries.
+publish = false
 name = "fib-quant"
 version = "0.1.0-alpha.1"
 edition = "2021"
