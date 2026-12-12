@@ -47,8 +47,10 @@ jobs:
       - name: Package list
         run: cargo package --list
 
-      - name: Publish dry run
-        run: cargo publish --dry-run
+      - name: Verify snapshot package and release lock
+        run: |
+          cargo metadata --no-deps --format-version 1 | jq -e '.packages[0].publish == []'
+          cargo package --locked
 
       - name: Final release assertion
         run: python3 scripts/publish_final_assert.py

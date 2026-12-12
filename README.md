@@ -1,5 +1,9 @@
 # fib-quant
 
+> **Source snapshot** · [Active development and releases](https://github.com/RecursiveIntell/Libraries/tree/main/fib-quant) · [Report an issue](https://github.com/RecursiveIntell/Libraries/issues)
+>
+> This checkout preserves the historical 0.1.0-alpha.1 source. Use the registry beta reader for existing beta artifacts. Check the license notes below before redistributing this snapshot.
+
 <!-- last-verified: 2026-10-29 -->
 
 [![Crates.io](https://img.shields.io/crates/v/fib-quant.svg)](https://crates.io/crates/fib-quant)
